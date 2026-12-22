@@ -1,0 +1,34 @@
+# Python virtual environment
+.venv/
+venv/
+myenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# API keys and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Protect private datasets
+data/*
+!data/README.md
+
+# Allow approved sample datasets
+data/*
+!data/README.md
+!data/samples/
+data/samples/*
+!data/samples/customer_profiles.csv
+!data/samples/customer_transactions.csv
